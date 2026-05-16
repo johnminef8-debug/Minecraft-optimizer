@@ -1,0 +1,17 @@
+name: MinecraftOptimizer
+version: 1.0.0
+main: com.minecraft.optimizer.MinecraftOptimizer
+description: Advanced server optimization plugin
+authors: [YourName]
+website: https://github.com/johnminef8-debug/minecraft-optimizer
+
+commands:
+  optim:
+    description: View optimization statistics
+    usage: /optim
+    aliases: [optimizer, opt]
+
+permissions:
+  optimizer.admin:
+    description: Permission to use optimizer commands
+    default: op
